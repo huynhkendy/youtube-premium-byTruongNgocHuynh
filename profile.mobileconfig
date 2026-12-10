@@ -1,0 +1,132 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>PayloadDisplayName</key>
+    <string>YouTube Premium </string>
+    <key>PayloadDescription</key>
+    <string>Hồ sơ cấu hình độc lập chặn quảng cáo YouTube và bật phát nền PiP qua máy chủ bảo mật.</string>
+    <key>PayloadOrganization</key>
+    <string>Truong Ngoc Huynh</string>
+    <key>PayloadIdentifier</key>
+    <string>com.nonedns.youtubegold.vip.profile</string>
+    <key>PayloadUUID</key>
+    <string>B419F2C0-8E22-4B7A-9C31-202611300001</string>
+    <key>PayloadVersion</key>
+    <integer>1</integer>
+    <key>PayloadRemovalDisallowed</key>
+    <false/>
+    <key>PayloadType</key>
+    <string>Configuration</string>
+    <key>PayloadContent</key>
+    <array>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.security.root</string>
+            <key>PayloadIdentifier</key>
+            <string>com.nonedns.youtubegold.rootca</string>
+            <key>PayloadUUID</key>
+            <string>B419F2C0-8E22-4B7A-9C31-202611300002</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadDisplayName</key>
+            <string>YouTube PREMIUM BY HUỲNH</string>
+            <key>PayloadCertificateFileName</key>
+            <string>YouTubeGold_RootCA.der</string>
+            <key>PayloadContent</key>
+            <data>
+MIIDHzCCAgegAwIBAgIUBzaOArMmRi8o2jjRwm9YiC6pdJEwDQYJKoZIhvcNAQELBQAwHzEdMBsG
+A1UEAwwUWW91VHViZSBHb2xkIFJvb3QgQ0EwHhcNMjYxMTE1MTA0ODEyWhcNMzYxMTEyMTA0ODEy
+WjAfMR0wGwYDVQQDDBRZb3VUdWJlIEdvbGQgUm9vdCBDQTCCASIwDQYJKoZIhvcNAQEBBQADggEP
+ADCCAQoCggEBALYvP7WYT1ZQ3yKiafDuitiXWioAfBCnxbN3FRCTFvD7XB9Hm4Kn1Jf0xCx+GIVf
+z0LBafvuiqcrTum7mruQ95IuA9vd7nXKeXol/P6AYzVDizDHYNV+4+0l1NGsCapMUZoXhAsGVAro
+zpVL8HKKMoMX9CjJ2hCl/yCoU8hfvJdzxuO2l9VpfIQbMHCci+WnbXBlLEvobjykid7Hf02Jaquz
+/rpifWT0xn6Ro0Cf8jUx/YVjV73huZ9YyY4A29OLE4kqV8tZNLikJ2kW6R5hGXgX63U7nPhbjFzk
+/8Djbvu7Rw2rMrUqpXyNNcWPkrfpA/Qk7eS3VBdtcuLFQ6EL+8MCAwEAAaNTMFEwHQYDVR0OBBYE
+FGKdTzitHNQmh79j68DehiNDCFswMB8GA1UdIwQYMBaAFGKdTzitHNQmh79j68DehiNDCFswMA8G
+A1UdEwEB/wQFMAMBAf8wDQYJKoZIhvcNAQELBQADggEBALIqO4gog4KOnahz6wlPb3eL1YfcGI2X
+bBEctAQKjeirV/q/M1csFfZYn6RF0PiBPtp9Zjiybqp/piqZoYGO+Vptwu5BIy61mnXY+KlAmey+
+WWF3RmjoaCb0fuatdKpYt5uK0f6vW4PXR303E+gwgPlmeC1znTPqZpCC4zXqEDdIF7ksDCHHDjfC
+LuRjZfY/qjJraxlqvxI96PWrZf9CksoT4Rb10b9LZCRDYEQnzkGcpY5TZeIHL1pgyJm01BoiT32F
+JU4nHwBW5xUa2WsPAnuZc4g3V1/wjivz4I6yLmljJGGvSQUXAi6tScecDxjAEFYy0MZJOzE8psBk
+DeyUaWw=
+            </data>
+        </dict>
+        <dict>
+            <key>PayloadType</key>
+            <string>com.apple.dnsSettings.managed</string>
+            <key>PayloadIdentifier</key>
+            <string>com.nonedns.youtubegold.dns</string>
+            <key>PayloadUUID</key>
+            <string>B419F2C0-8E22-4B7A-9C31-202611300003</string>
+            <key>PayloadVersion</key>
+            <integer>1</integer>
+            <key>PayloadDisplayName</key>
+            <string>YouTube Gold DNS</string>
+            <key>PayloadOrganization</key>
+            <string>YTB PRE BY HUỲNH</string>
+            <key>PayloadDescription</key>
+            <string>Máy chủ DoH phân giải riêng cho YouTube Gold VIP (Chặn Ads + PiP).</string>
+            <key>DNSSettings</key>
+            <dict>
+                <key>DNSProtocol</key>
+                <string>HTTPS</string>
+                <key>ServerURL</key>
+                <string>https://dns.nonedns.com/youtube-dns-query/1d868216ba357c9253fa1c39ff53192c</string>
+                <key>ServerAddresses</key>
+                <array>
+                    <string>103.82.195.148</string>
+                </array>
+                <key>SupplementalMatchDomains</key>
+                <array>
+                    <string>youtubei.googleapis.com</string>
+                    <string>youtubei-pa.googleapis.com</string>
+                    <string>youtube.googleapis.com</string>
+                    <string>s.youtube.com</string>
+                    <string>www.youtube.com</string>
+                    <string>m.youtube.com</string>
+                    <string>youtubei-ad.googleapis.com</string>
+                    <string>youtubead.googleapis.com</string>
+                    <string>ads.youtube.com</string>
+                    <string>ad.youtube.com</string>
+                    <string>imasdk.googleapis.com</string>
+                    <string>doubleclick.net</string>
+                    <string>googleads.g.doubleclick.net</string>
+                    <string>pubads.g.doubleclick.net</string>
+                    <string>ad.doubleclick.net</string>
+                    <string>static.doubleclick.net</string>
+                    <string>adclick.g.doubleclick.net</string>
+                    <string>stats.g.doubleclick.net</string>
+                    <string>googlesyndication.com</string>
+                    <string>pagead2.googlesyndication.com</string>
+                    <string>googleadservices.com</string>
+                    <string>adservice.google.com</string>
+                    <string>pagead.l.google.com</string>
+                    <string>partnerad.l.google.com</string>
+                    <string>2mdn.net</string>
+                    <string>dns.google</string>
+                </array>
+            </dict>
+            <key>OnDemandRules</key>
+            <array>
+                <dict>
+                    <key>Action</key>
+                    <string>Connect</string>
+                    <key>InterfaceTypeMatch</key>
+                    <string>WiFi</string>
+                </dict>
+                <dict>
+                    <key>Action</key>
+                    <string>Connect</string>
+                    <key>InterfaceTypeMatch</key>
+                    <string>Cellular</string>
+                </dict>
+                <dict>
+                    <key>Action</key>
+                    <string>Connect</string>
+                </dict>
+            </array>
+        </dict>
+    </array>
+</dict>
+</plist>
